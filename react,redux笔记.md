@@ -1,5 +1,6 @@
 中间件redux-thunk的作用:    
->1: Action 是由store.dispatch方法发送的,而store.dispatch方法正常情况下，参数只能是对象，不能是函数. 所以需要使用中间件redux-thunk
+>1: Action 是由store.dispatch方法发送的,而store.dispatch方法正常情况下，参数只能是对象，不能是函数. 所以需要使用中间件redux-thunk    
+
 ```
 import { createStore, applyMiddleware } from 'redux';
 import thunk from 'redux-thunk';
