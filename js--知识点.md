@@ -36,21 +36,26 @@ function Tostr(item){
 }
 ```
 >上面代码太累赘, 可以使用toFixed(), 方法来取代.    
+
 ```
 // var ss = 23.toFixed(2); 这样写会报错
-    	// var ss = (23.25462).toFixed(2); 这样就正确了
-    	/*var ss = 23;
-    	var ss1 = ss.toFixed(2); 这样也是正确的*/
-    	// 数组去重
-    	/*var ss = [2,3,4,5,6,7,2,3,2,3,56,7,8,9,9,0,23,3];
-    	var b = [];
-    	for(var i = 0 ;  i < ss.length ; i ++){
-    		if(b.toString().indexOf(ss[i]) === -1){
-    			b.push(ss[i]);
-    		}
-    	}
-    	console.log(b);*/
-    	var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
-    	var ss1 = ss.toString().split(',');
-    	console.log(ss1);
+// var ss = (23.25462).toFixed(2); 这样就正确了
+var ss = 23;
+var ss1 = ss.toFixed(2); 这样也是正确的
+```
+```
+// 数组去重
+var ss = [2,3,4,5,6,7,2,3,2,3,56,7,8,9,9,0,23,3];
+var b = [];
+for(var i = 0 ;  i < ss.length ; i ++){
+    if(b.toString().indexOf(ss[i]) === -1){
+    	b.push(ss[i]);
+    }
+}
+console.log(b);*/
+```
+```	
+var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
+var ss1 = ss.toString().split(',');
+console.log(ss1);
 ```
