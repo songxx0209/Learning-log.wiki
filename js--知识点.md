@@ -68,6 +68,21 @@ function unique(arr){
     }
     return shu;
 }
+es6方法: let unique = arr => new Set(arr);
+
+
+function randomize(arr) {
+    		if(arr && Array.isArray(arr)) {
+    			var data = [].concat(arr);
+    			for(let i = data.length - 1; i >= 0; i--) {
+	    			let randomIndex = Math.floor(Math.random() * (i + 1));
+	    			let itemAtIndex = data[randomIndex];
+	    			data[randomIndex] = data[i];
+            		data[i] = itemAtIndex;
+	    		}
+    		}
+    		return data;
+    	}
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
