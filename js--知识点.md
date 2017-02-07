@@ -83,6 +83,16 @@ function randomize(arr) {
     		}
     		return data;
     	}
+
+function createArray(count) {
+    let arr = [];
+    if(!isNaN(count)) {
+    	for(let i = 0 ; i <= count; i++) {
+    	    arr.push(i);
+    	}
+    }
+    return arr;
+}
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
