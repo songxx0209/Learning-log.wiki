@@ -54,19 +54,18 @@ for(var i = 0 ;  i < ss.length ; i ++){
 }
 console.log(b);*/
 
-            function normalize(arr) {
-	        if (arr && Array.isArray(arr)) {
-	            var i, len, map = {};
-	            for (i = arr.length; i >= 0; --i) {
-	                if (arr[i] in map) {
-	                    arr.splice(i, 1);
-	                } else {
-	                    map[arr[i]] = true;
-	                }
-	            }
-	        }
-	        return arr;
-	    }
+function unique(arr){
+    let obj = {};
+    let shu = [].concat(arr);
+    for(let i = shu.length; i >= 0; --i){
+	if(shu[i] in obj) {
+	    shu.splice(i, 1);
+	} else {
+	    obj[shu[i]] = shu[i];
+	}
+    }
+    return shu;
+}
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
