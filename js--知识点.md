@@ -56,8 +56,8 @@ console.log(b);*/
 
 function unique(arr){
     if (arr && Array.isArray(arr)) {
-        let obj = {};
-        let shu = [].concat(arr);
+        var obj = {};
+        var shu = [].concat(arr);
         for(let i = shu.length; i >= 0; --i){
 	    if(shu[i] in obj) {
 	        shu.splice(i, 1);
