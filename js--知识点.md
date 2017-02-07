@@ -55,14 +55,16 @@ for(var i = 0 ;  i < ss.length ; i ++){
 console.log(b);*/
 
 function unique(arr){
-    let obj = {};
-    let shu = [].concat(arr);
-    for(let i = shu.length; i >= 0; --i){
-	if(shu[i] in obj) {
-	    shu.splice(i, 1);
-	} else {
-	    obj[shu[i]] = shu[i];
-	}
+    if (arr && Array.isArray(arr)) {
+        let obj = {};
+        let shu = [].concat(arr);
+        for(let i = shu.length; i >= 0; --i){
+	    if(shu[i] in obj) {
+	        shu.splice(i, 1);
+	    } else {
+	        obj[shu[i]] = shu[i];
+	    }
+        }
     }
     return shu;
 }
