@@ -53,6 +53,20 @@ for(var i = 0 ;  i < ss.length ; i ++){
     }
 }
 console.log(b);*/
+
+            function normalize(arr) {
+	        if (arr && Array.isArray(arr)) {
+	            var i, len, map = {};
+	            for (i = arr.length; i >= 0; --i) {
+	                if (arr[i] in map) {
+	                    arr.splice(i, 1);
+	                } else {
+	                    map[arr[i]] = true;
+	                }
+	            }
+	        }
+	        return arr;
+	    }
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
