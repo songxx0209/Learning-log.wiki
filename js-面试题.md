@@ -50,6 +50,7 @@ var ss1 = ss.toFixed(2); 这样也是正确的
 ```
 ```
 // 数组去重
+// 方法一
 var ss = [2,3,4,5,6,7,2,3,2,3,56,7,8,9,9,0,23,3];
 var b = [];
 for(var i = 0 ;  i < ss.length ; i ++){
@@ -57,8 +58,8 @@ for(var i = 0 ;  i < ss.length ; i ++){
     	b.push(ss[i]);
     }
 }
-console.log(b);*/
-
+console.log(b);
+// 方法二
 function unique(arr){
     if (arr && Array.isArray(arr)) {
         var obj = {};
@@ -73,8 +74,35 @@ function unique(arr){
     }
     return shu;
 }
+// 方法三
 es6方法: let unique = arr => new Set(arr);
 
+// 字符串去重
+// 方法一
+var ss = 'helloworldHOel';
+function unquie(str) {
+    let obj = {};
+    let zi = '';
+    for(let i = 0; i < str.length; i++) {
+	if(obj.hasOwnProperty(str[i]) === false) {
+	    obj[str[i]] = str[i];
+		zi += str[i];
+	    }
+    }
+    return zi;
+}
+console.log(unquie(ss));
+// 方法二
+function unquie(str) {
+    let zi = '';
+    for(let i = 0; i < str.length; i++) {
+	if(zi.indexOf(str[i]) === -1) {
+	    zi += str[i];
+	}
+    }
+    return zi;
+}
+总结去重思想：原去重对象A，新建一个空的容器B，遍历A-判断B中是否有这个元素，如果没有就放入B中，有就跳过，最终的B就是去重后的数据；
 // 洗牌算法
 function randomize(arr) {
     		if(arr && Array.isArray(arr)) {
@@ -92,6 +120,4 @@ function randomize(arr) {
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
-var ss1 = ss.toString().split(',');
-console.log(ss1);
-```
+var ss1 = ss.toString().split(',
