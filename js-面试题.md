@@ -1,42 +1,28 @@
 ```
-function toDecimal(x) {   
-  var f = parseFloat(x);  
-  if (isNaN(f)) {  
-      return false;  
-  }  
-  var f = Math.round(x*100)/100;  
-  var s = Tostr(f);
-  
-  var a0 = s-0;
-  var a1 = Math.round(a0*10)/10;
-  if(a1>a0){
-    a1 = Tostr(a1)
-    console.log('1',a1);
-  }else if(a1<a0){
-    a1 += 0.05;
-    a1 = Math.round(a1*100)/100; 
-    console.log('2',a1);
-  }else{
-    a1 = Tostr(a1);
-    console.log('3',a1);
-  }
-  return a1;  
-}
-function Tostr(item){
-  var s = item.toString();  
-  var rs = s.indexOf('.');  
-  if (rs < 0) {  
-      rs = s.length;  
-      s +=  '.';  
-  }  
-  while (s.length <= rs + 2) {  
-      s += '0';  
-  }  
-  return s;
+// 将数组从小到大的排序,实现sort()方法
+function mySort() { 
+    var ss = new Array();
+    var flag = false;  // 定义一个变量为false，未交换位置
+    ss = arguments;
+    for(let i = 0 ; i < ss.length-1; i++) {  //ss.length-1  : 最后一个数移动到第一个去只需要那么多步就可以了
+    
+        for(let j = 1 ; j < ss.length; j++) {  // 冒泡相邻两个比较,满足条件就互换位置
+            if(ss[j-1] > ss[j]){
+                var temp = ss[j-1];
+                ss[j-1] = ss[j];
+                ss[j] = temp;
+                flag = true; 
+            }
+        }
+        if(flag){
+            flag = false; //如果交换了位置，将flag重新设为false
+        }else{
+            break;       //如果未交换，则跳出循环
+        }
+    }
+    return ss;
 }
 ```
->上面代码太累赘, 可以使用toFixed(), 方法来取代.    
-
 ```
 // var ss = 23.toFixed(2); 这样写会报错
 // var ss = (23.25462).toFixed(2); 这样就正确了
