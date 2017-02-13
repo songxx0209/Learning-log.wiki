@@ -17,6 +17,7 @@ aa([1,3,45,6,7,8]);
 ```
 
 
+### 排序-冒泡算法
 ```
 // 将数组从小到大的排序,实现sort()方法
 function mySort() { 
@@ -48,6 +49,7 @@ function mySort() {
 var ss = 23;
 var ss1 = ss.toFixed(2); 这样也是正确的
 ```
+### 去重详解
 ```
 // 数组去重
 // 方法一
@@ -103,6 +105,11 @@ function unquie(str) {
     return zi;
 }
 总结去重思想：原去重对象A，新建一个空的容器B，遍历A-判断B中是否有这个元素，如果没有就放入B中，有就跳过，最终的B就是去重后的数据；
+```
+```	
+var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
+var ss1 = ss.toString().split(',');
+
 // 洗牌算法
 function randomize(arr) {
     		if(arr && Array.isArray(arr)) {
@@ -116,8 +123,4 @@ function randomize(arr) {
     		}
     		return data;
     	}
-
 ```
-```	
-var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
-var ss1 = ss.toString().split(',
