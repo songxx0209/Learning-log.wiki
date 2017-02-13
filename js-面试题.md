@@ -56,7 +56,7 @@ function unique(arr){
 }
 es6方法: let unique = arr => new Set(arr);
 
-
+// 洗牌算法
 function randomize(arr) {
     		if(arr && Array.isArray(arr)) {
     			var data = [].concat(arr);
@@ -70,15 +70,6 @@ function randomize(arr) {
     		return data;
     	}
 
-function createArray(count) {
-    let arr = [];
-    if(!isNaN(count)) {
-    	for(let i = 0 ; i <= count; i++) {
-    	    arr.push(i);
-    	}
-    }
-    return arr;
-}
 ```
 ```	
 var ss = [2,34,5,6,67,7,[2,3,5,5,67,7,88,2]];
