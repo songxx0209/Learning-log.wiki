@@ -1,3 +1,22 @@
+###[foreach方法讲解](https://www.denpe.com/jsbook/javascript-array-foreach.html)
+
+```
+function calls() {
+    this.food = function (){
+        console.log('hello world!');
+    }
+}
+function aa(arr) {
+    console.log(arguments);
+    arr.forEach(function (value, i){
+        console.log(value);
+        this.food();
+    }, calls());
+}
+aa([1,3,45,6,7,8]);
+```
+
+
 ```
 // 将数组从小到大的排序,实现sort()方法
 function mySort() { 
