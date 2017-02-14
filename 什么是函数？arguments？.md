@@ -52,3 +52,14 @@
 > ```
 >
 > 开始funcA保存的是递归函数地址的指针并将其赋值给funcB，后面funcA的值变成了指向返回0函数的地址；
+
+```
+var oo = {a:1};
+var ss = 23;
+function add(it, is) {
+    it.a += 10;
+    is += 2;
+}
+add(oo, ss);
+console.log(oo, ss);  // {a:11} 23  引用类型改变了,基本类型没有变
+```
