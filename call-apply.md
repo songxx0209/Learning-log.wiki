@@ -86,6 +86,7 @@ add.apply(this);
 add.apply(window);
 add.apply(o);
 ```
+
 ##callee  --
 是arguments对象的一个属性,arguments.callee是一个指针, 指向拥有这个arguments对象的函数.
 ##caller  --函数的对象
