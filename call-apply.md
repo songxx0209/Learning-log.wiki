@@ -99,7 +99,7 @@ function add() {
 var bindFun = add.bind(o);
 bindFun();
 ```
-> bindFun()函数的this值 等于 对象o；
+> `bindFun()函数的this值 等于 对象o；`
 
 
 ##callee  --
