@@ -53,6 +53,7 @@
 >
 > 开始funcA保存的是递归函数地址的指针并将其赋值给funcB，后面funcA的值变成了指向返回0函数的地址；
 
+####arguments只能按值传递
 ```
 var oo = {a:1};
 var ss = 23;
