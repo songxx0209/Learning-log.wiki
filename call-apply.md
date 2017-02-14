@@ -87,6 +87,21 @@ add.apply(window);
 add.apply(o);
 ```
 
+## bind
+```
+window.color = 'red';
+var o = {color:'blue'};
+
+function add() {
+	console.log(this.color);
+}
+
+var bindFun = add.bind(o);
+bindFun();
+```
+> bindFun()函数的this值 等于 对象o；
+
+
 ##callee  --
 是arguments对象的一个属性,arguments.callee是一个指针, 指向拥有这个arguments对象的函数.
 ##caller  --函数的对象
