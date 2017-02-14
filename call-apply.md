@@ -75,7 +75,17 @@ var domNodes = Array.prototype.slice.call(document.getElementsByTagName("*"));
 这样domNodes就可以应用Array下的所有方法了
 ## apply
 > apply(a1, a2), 接收两个参数, a1是其运行函数的作用域, a2是一个数组,可以使Array实例,也可以是arguments对象
-
+```
+window.color = 'red';
+var o = {color:'blue'};
+function add() {
+    console.log(this.color);
+}
+add();
+add.apply(this);
+add.apply(window);
+add.apply(o);
+```
 ##callee  --
 是arguments对象的一个属性,arguments.callee是一个指针, 指向拥有这个arguments对象的函数.
 ##caller  --函数的对象
