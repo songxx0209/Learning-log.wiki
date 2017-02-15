@@ -1,4 +1,6 @@
-###[foreach方法讲解](https://www.denpe.com/jsbook/javascript-array-foreach.html)
+###[js对象方法讲解](https://www.denpe.com/jsbook/javascript-array-foreach.html)
+
+###foreach方法讲解
 
 ```
 function calls() {
