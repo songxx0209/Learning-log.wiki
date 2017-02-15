@@ -7,3 +7,5 @@ Welcome to the Learning-log wiki!
 [免费vpn地址1](https://doub.io/sszhfx/)
 
 [免费vpn地址2](https://freevpnss.cc/)
+
+[免费vpn地址3](https://superss.arukascloud.io/)
