@@ -11,3 +11,5 @@ Welcome to the Learning-log wiki!
 [免费vpn地址3](https://superss.arukascloud.io/)
 
 [调试es6](http://jsbin.com/qoqudatoco/edit?js,console,output)
+
+[react+webpack的简单配置教程](https://segmentfault.com/a/1190000008483352)
