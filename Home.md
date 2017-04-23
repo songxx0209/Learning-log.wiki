@@ -15,3 +15,5 @@ Welcome to the Learning-log wiki!
 [调试es6](http://jsbin.com/qoqudatoco/edit?js,console,output)
 
 [react+webpack的简单配置教程](https://segmentfault.com/a/1190000008483352)
+
+[jq-banner](http://sc.chinaz.com/tag_jiaoben/banner.html)
